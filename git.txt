@@ -1,0 +1,48 @@
+
+to clone a repo from github 
+git clone <url>
+
+list the files in folder
+ls
+
+create a new file
+touch hello.html
+
+add a specific file to github
+git add hello.html
+
+to save changes to the file in local repo not github
+git commit -m "add a line"
+
+to check my repo status
+git status
+
+to push the code to github
+git push
+
+if someone commit changes on github you are able to see and edit it by
+git pull
+
+if you change and commit something in your vs code and another person also changes in other vs code and when you merge both it shows a merge conflict where both commits are shown you have to fix it and then commits and push the change
+
+to see all the previous commits you changes
+git log
+
+to go back to your previous commit
+git reset
+git reset --hard <commit hash> (which you see in git log)
+git reset --hard origin/master
+
+
+branches in repo
+git branch
+
+to create a new branch
+git checkout -b <branch name>
+
+to switch to other branch
+git checkout <branch name>
+
+to merge both branches
+git merge <other branch name>
+
